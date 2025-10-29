@@ -1,6 +1,6 @@
 # Hi, I'm Pallavi Jain 👋
 
-### 💻 Senior .NET Full Stack Developer | Tech Leader 
+### 💻 Senior Full Stack Developer | Tech Leader | Azure | AI Integrations
 
 I'm a full stack developer with 16 years of professional experience, currently leading teams and delivering scalable web applications using modern technologies like **C#, .NET 8, React, Azure, AWS, and SQL Server**. I believe in writing clean, maintainable code and delivering high-quality solutions that solve real business problems. 
 
@@ -12,6 +12,9 @@ I’m passionate about tech, mentoring, and creating systems that are not only f
 
 **Backend:**  
 C#.NET · ASP.NET Core · .NET 8 · Web API · Node.js · RESTful Services  
+
+**AI & Intelligent Systems**
+Azure OpenAI, Azure AI Foundry, Semantic Kernel, LangChain, LangGraph, OpenAI API, RAG (Retrieval-Augmented Generation), vector databases (pgvector, Pinecone)
 
 **Frontend:**  
 React · Next.js · JavaScript · TypeScript · HTML5 · CSS3  
