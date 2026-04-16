@@ -131,7 +131,7 @@ Here’s what some amazing clients have said about working with me on Upwork:
 ## 🤝 Let’s Connect
 
 - 📧 Email: pallavijain777@gmail.com  
-- 💼 [LinkedIn](https://www.linkedin.com/) [(https://www.linkedin.com/in/pallavi-abax/  ]
+- 💼 [LinkedIn](https://www.linkedin.com/) [(https://www.linkedin.com/in/pallavijain7/  ]
 - 🌍 [Upwork Profile][(https://www.upwork.com/freelancers/~014829cdf53bdcf5f4)  ]
 
 ---
